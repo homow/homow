@@ -151,7 +151,7 @@ Feel free to reach out for collaboration
     <img src="https://cdn.simpleicons.org/gmail/D14836" alt="Email" width="40" height="40" style="border-radius: 50%; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://t.me/homow_dev" target="_blank">
+  <a href="https://t.me/everyday_normal_here" target="_blank">
     <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="40" height="40" style="border-radius: 50%; box-shadow: 0 2px 6px rgba(0,0,0,0.2);" />
 &nbsp;&nbsp;
   <a href="https://www.instagram.com/homow_dev" target="_blank">
