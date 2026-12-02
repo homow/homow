@@ -163,6 +163,6 @@ Feel free to reach out for collaboration
   Or just message me on:<br/><br/>
 
 📧 <a href="mailto:homow_dev@proton.me">Email</a>: homow_dev@proton.me<br/>
-📱 <a href="https://t.me/homow_dev">Telegram</a>: @homow_dev<br/>
+📱 <a href="https://t.me/everyday_normal_here">Telegram</a>: @everyday_normal_here<br/>
 📟 <a href="https://www.instagram.com/homow_dev">Instagram</a>: homow_dev
 </p>
