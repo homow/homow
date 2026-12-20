@@ -25,6 +25,7 @@
 * 🐧 Passionate about **Linux, DevOps, containerization, and production infrastructure**
 * 🪢 Currently building backend systems with **NestJS, Drizzle, PostgreSQL, Redis, and Vitest**
 * 🏗️ Interested in designing systems that are **maintainable, performant, reliable, and easy to deploy**
+* 📚 Currently expanding my knowledge in **Go (Golang)** and **DevOps**, with a focus on infrastructure automation and deployment workflows
 
 I focus on building backend systems with a strong emphasis on **architecture, performance, and maintainability** — from API design and database structure to containerization and deployment.
 
