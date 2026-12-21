@@ -11,7 +11,9 @@
       System Architecture, Backend‑focused & DevOps
     </strong>
   </div>
+  
   <br></br>
+  
   <div align="center">  
     <img src="sponge.gif" width="500" height="370" alt="fun">
   </div>
@@ -39,17 +41,21 @@ It's about building systems that continue to work well as they grow.**
 <div align="center"><p><strong>Programming Languages, Frameworks & Runtimes</strong></p></div>
 
 <div align="center">
-<table>
-<tr>
-<td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48"/><br><sub><b>JavaScript</b></sub></td>
-<td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48"/><br><sub><b>TypeScript</b></sub></td>
-<td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=nodejs&textAlignment=vertical" width="50" /><br><sub><b>Node.js</b></sub></td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=bun&perline=9&theme=dark" /><br><sub><b>Bun</b></sub></td>
-</tr>
+  <table>
+    <tr>
+    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48"/><br><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48"/><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=nodejs&textAlignment=vertical" width="50" /><br><sub><b>Node.js</b></sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=bun&perline=9&theme=dark" /><br><sub><b>Bun</b></sub></td>
+  </tr>
+
 <tr>
 <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48"/><br><sub><b>React.js</b></sub></td>
+
 <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="48" height="48" style="filter: invert(1);"/><br><sub><b>Next.js</b></sub></td>
+
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=express&perline=9&theme=dark" /><br><sub><b>Express.js</b></sub></td>
+
 <td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=nestjs&textAlignment=vertical" width="50" /><br><sub><b>NestJS</b></sub></td>
 </tr>
 </table>
