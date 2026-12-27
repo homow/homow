@@ -100,10 +100,12 @@ It's about building systems that continue to work well as they grow.**
 
 <div align="center"><p><strong>Additional Tools & Technologies</strong></p></div>
 <div align="center">
-<table><tr>
-<td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=graphql&textAlignment=vertical" width="50" /><br><sub><b>GraphQL</b></sub></td>
-<td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=socketdotio&textAlignment=vertical&color=%233b82f6" width="50" /><br><sub><b>WebSocket</b></sub></td>
-</tr></table>
+  <table>
+  <tr>
+    <td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=graphql&textAlignment=vertical" width="50" /><br><sub><b>GraphQL</b></sub></td>
+    <td align="center" width="100"><img src="https://readmecodegen.vercel.app/api/social-icon?name=socketdotio&textAlignment=vertical&color=%233b82f6" width="50" /><br><sub><b>WebSocket</b></sub></td>
+  </tr>
+  </table>
 </div>
 </div>
 
