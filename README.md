@@ -1,5 +1,4 @@
 <div align="center">
-
   <div>
     <strong>
       Full-Stack Developer
